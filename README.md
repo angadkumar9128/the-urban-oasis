@@ -1,5 +1,7 @@
 # How to run this project :
 
+https://the-urban-oasis.vercel.app/
+
 - First create a google studio (studio.google.com) API Key then paste in .env file like this : GEMINI_API_KEY=AIzaSyDzpbXoHkeTpPy2Wvi5GyUmC1pIE0Dsc68 .
 - Then run this command in terminal Bash : npm install
 - After that run this command : npm run dev
